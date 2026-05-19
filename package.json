@@ -1,0 +1,14 @@
+{
+  "name": "zpr",
+  "version": "1.0.0",
+  "description": "Create zellij sessions for GitHub PRs with git worktrees",
+  "bin": {
+    "zpr": "./zpr.ts"
+  },
+  "scripts": {
+    "start": "bun zpr.ts"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  }
+}
